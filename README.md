@@ -36,7 +36,7 @@ MCA graduate from Bangalore University with a strong foundation in software deve
 
 ## Let's Connect
 
-- **LinkedIn:** [Shalini A](https://www.linkedin.com/in/shalini-a-b4b429300)
+- **LinkedIn:** [Shalini A](https://www.linkedin.com/in/shalini-a-b4b429306)
 - **Email:** shalinia1320@gmail.com
 
 ---
